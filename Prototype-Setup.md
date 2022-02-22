@@ -1,3 +1,4 @@
+# Prototype Setup
 Proposed Materials:
 - I2C 20x04 LCD Display Module
 - Joystick
