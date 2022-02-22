@@ -5,5 +5,5 @@ Proposed Materials:
 - button
 - resistor
 
-Fritzing diagram placeholder
+Fritzing diagram placeholder<br/>
 description of used components
